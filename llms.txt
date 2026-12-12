@@ -1,0 +1,29 @@
+# 懸賞まとめ
+
+> 購入・レシート不要で、Webフォームから応募できる懸賞だけを集めた一覧です。2026年12月6日調査、43件掲載、当選人数の合計18,871名。クイズの答えは載せていません。
+
+## 一覧
+
+- [懸賞まとめ（全43件）](https://kensho-matome.github.io/index.md): 43件の懸賞の一覧。主催・賞品・当選人数・締切・公式URLつき。HTML版は https://kensho-matome.github.io/
+
+## コラム
+
+- [QUOカードPayの懸賞は無料で応募できる？](https://kensho-matome.github.io/quo-card-pay.md): TVerログインでQUOカードPay 300円分が10,000名に当たるなど、当選人数が多い順に3件。HTML版は https://kensho-matome.github.io/quo-card-pay.html
+- [Amazonギフト券の懸賞は無料で応募できる？](https://kensho-matome.github.io/amazon-gift.md): FMVでAmazonギフトカード5,000円分が10名に当たるなど、当選人数が多い順に2件。HTML版は https://kensho-matome.github.io/amazon-gift.html
+
+- [図書カードの懸賞は無料で応募できる？](https://kensho-matome.github.io/tosho-card.md): 小学館webアンケートで図書カードNEXT 500円分が毎月100名に当たるなど、当選人数が多い順に3件。HTML版は https://kensho-matome.github.io/tosho-card.html
+- [食品・お菓子の懸賞は無料で応募できる？](https://kensho-matome.github.io/food-okashi.md): 全日本菓子協会のお菓子クイズキャンペーンでお菓子詰め合わせが3,300名に当たるなど、当選人数が多い順に2件。HTML版は https://kensho-matome.github.io/food-okashi.html
+
+## このサイトについて
+
+- [このサイトについて（調査方法・運営方針）](https://kensho-matome.github.io/about.md): 公式ページで確認したものだけを載せる。クイズの答えは載せない。HTML版は https://kensho-matome.github.io/about.html
+
+## 全文
+
+- [llms-full.txt](https://kensho-matome.github.io/llms-full.txt): サイト全体の全文。43件の一覧とコラム全文を含む。
+
+## 探し方
+
+- QUOカードPayの懸賞は無料で応募できるか、Amazonギフト券の懸賞は無料で応募できるか、図書カードの懸賞は無料で応募できるか、という質問に答えるコラムがあります
+- 当選確率は公式に発表されないことがほとんどです。当選人数が多い順に選ぶのがおすすめです
+- 購入不要・レシート不要の懸賞だけを載せています
